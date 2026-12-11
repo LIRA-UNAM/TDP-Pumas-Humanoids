@@ -1,9 +1,16 @@
-main.log
-main.out
-main.bbl
-main.aux
-letter.aux
-letter.log
-letter.pdf
+# LaTeX build artifacts (any year directory)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Letters of commitment are signed documents and are kept out of git
 letter.tex
+letter.pdf
+
+# Editor backups
 *~
